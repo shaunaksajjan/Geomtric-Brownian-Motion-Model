@@ -2,7 +2,7 @@
 
 Forecasts a range of future stock prices using Geometric Brownian Motion (GBM) and Monte Carlo simulation, then tests those forecasts against past data.
 
-**Live app:** [Open the forecaster](PASTE-YOUR-LINK-HERE)
+**Live app:** [Open the forecaster](https://shaunak-geometric-brownian-motion-model-forecaster.streamlit.app/)
 
 ## Features
 - Daily, weekly and monthly price history (candlestick or line)
